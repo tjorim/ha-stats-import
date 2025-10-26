@@ -40,7 +40,7 @@ def import_statistics(source_db, target_db, batch_size=1000, dry_run=False):
     target_metadata = {row[1]: row[0] for row in target_cur.fetchall()}
     
     # Prepare the insert statement
-    column_names = ['id', 'created', 'metadata_id', 'start', 'mean', 'min', 'max', 'last_reset', 'state', 'sum', 'created_ts', 'start_ts', 'last_reset_ts']
+    column_names = ['id', 'created', 'metadata_id', 'start', 'mean', 'min', 'max', 'last_reset', 'state', 'sum', 'created_ts', 'start_ts', 'last_reset_ts', 'mean_weight']
     
     # Process rows in batches
     skip_all = set()
